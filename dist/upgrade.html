@@ -1,0 +1,55 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .upgradeBox {
+        display: none;
+        height: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .upgradeBox .upgradeIcon {
+        animation: load 2s linear infinite;
+      }
+      .upgradeBox .upgradeIcon .iconfont {
+        font-size: 35px;
+        color: #409efc;
+      }
+      .upgradeBox .upgradeTit {
+        text-align: center;
+        line-height: 30px;
+        color: #409efc;
+      }
+      .upgradeBox .upgradeText {
+        text-align: center;
+        color: #ccc;
+        height: 50px;
+      }
+      @keyframes load {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+      /* 解决出现多个的人问题 */
+      .upgradeBox:first-child {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="upgradeBox">
+      <div class="upgradeIcon">
+        <img src="./images/svg/sys-upgradeloading.svg" width="24px" height="24px" />
+      </div>
+      <div class="upgradeTit">产品升级中...</div>
+      <div class="upgradeText">升级会耗费较长时间，请耐心等待</div>
+    </div>
+  </body>
+</html>

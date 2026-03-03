@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[703],{10703:(s,a,c)=>{c.r(a),c.d(a,{default:()=>o});const o={columns:["count"],rows:[{count:"10%"}]}}}]);

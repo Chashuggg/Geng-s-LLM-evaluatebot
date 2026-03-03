@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[4877],{44877:(s,a,e)=>{e.r(a),e.d(a,{default:()=>l});const l={columns:["url"],rows:[{url:"index.png"}]}}}]);

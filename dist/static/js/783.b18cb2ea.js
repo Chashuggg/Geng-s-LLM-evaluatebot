@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[783],{33164:(s,a,e)=>{e.r(a),e.d(a,{listFn:()=>p});var t=e(10516);const n="/api/v2/starmap/TimeLineTest";function p(s){return(0,t.A)({url:n,method:"get",params:s})}}}]);

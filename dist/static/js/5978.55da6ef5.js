@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[5978],{5978:(a,t,e)=>{e.r(t),e.d(t,{default:()=>o});var s=e(23885);const l=s.R.application.universal.i18n.t,o={columns:["title","label","total","percentage"],rows:[{title:l("dashboard.chart.data.dataRows44"),label:l("dashboard.chart.data.dataRows45"),total:34,percentage:9}]}}}]);

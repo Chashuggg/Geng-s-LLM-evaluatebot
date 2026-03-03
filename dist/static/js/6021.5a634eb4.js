@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[6021],{76021:(s,a,e)=>{e.r(a),e.d(a,{default:()=>p});const p={columns:["url"],rows:[{url:"http://10.11.11.100/thpower/"}]}}}]);

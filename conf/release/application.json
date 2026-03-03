@@ -1,0 +1,89 @@
+{
+  "service": {
+    "address": "0.0.0.0",
+    "port": 18620
+  },
+  "evaluate_dataset": {
+    "dir": "/evaluate-dataset"
+  },
+  "evaluate_llm_config": {
+    "dir": "/evaluate-llm-config"
+  },
+  "evaluate_algorithm": {
+    "dir": "/evaluate-algorithm"
+  },
+  "augmentate_dataset": {
+    "dir": "/augmentate-dataset"
+  },
+  "augmentate_llm_config": {
+    "dir": "/augmentate-llm-config"
+  },
+  "augmentate_model": {
+    "dir": "/augmentate-model"
+  },
+  "validate_dataset": {
+     "dir": "/validate-dataset"
+  },
+  "validate_llm_config": {
+     "dir": "/validate-llm-config"
+  },
+  "dataset_dataset": {
+     "dir": "/dataset-dataset"
+  },
+  "dataset_llm_config": {
+     "dir": "/dataset-llm_config"
+  },
+  "capacitate_dataset": {
+    "dir": "/capacitate-dataset"
+  },
+  "capacitate_llm_config": {
+    "dir": "/capacitate-llm-config"
+  },
+  "generate_dataset": {
+    "dir": "/generate-dataset"
+  },
+  "generate_prompt": {
+    "dir": "/generate-prompt"
+  },
+  "generate_algorithm": {
+    "dir": "/generate-algorithm"
+  },
+  "multi_evaluate_dataset": {
+    "dir": "/multi_evaluate-dataset"
+  },
+  "multi_evaluate_llm_config": {
+    "dir": "/multi_evaluate-llm-config"
+  },
+  "multi_evaluate_algorithm": {
+    "dir": "/multi_evaluate-algorithm"
+  },
+  "offline_evaluate_dataset": {
+    "dir": "/offline_evaluate-dataset"
+  },
+  "offline_evaluate_algorithm": {
+    "dir": "/offline_evaluate-algorithm"
+  },
+  "offline_evaluate_llm_config": {
+    "dir": "/offline_evaluate-llm-config"
+  },
+  "offline_evaluate_export": {
+    "dir": "/offline_evaluate_export"
+  },
+  "offline_evaluate_export_agent": {
+    "dir": "/offline_evaluate_export_agent"
+  },
+  "off_agent_eva_dataset": {
+    "dir": "./off_agent_eva-dataset"
+  },
+  "off_agent_eva_llm_config": {
+    "dir": "./off_agent_eva-llm-config"
+  },
+  "storage": {
+    "database": "storage-grape-service.db"
+  },
+  "broker": {
+    "minPort": 60000,
+    "maxPort": 60999,
+    "maxRetries": 100
+  }
+}

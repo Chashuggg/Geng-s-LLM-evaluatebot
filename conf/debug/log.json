@@ -1,0 +1,8 @@
+{
+  "fileName": "ai_execute_{time:YYYY-MM-DD}.log",
+  "errorFileName": "ai_execute_error_{time:YYYY-MM-DD}.log",
+  "format": "{time} {level} {message}",
+  "rotation": "100 MB",
+  "compression": "zip",
+  "level": "DEBUG"
+}

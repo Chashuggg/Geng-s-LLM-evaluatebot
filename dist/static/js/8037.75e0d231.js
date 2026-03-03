@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[8037],{78037:(e,s,a)=>{a.r(s),a.d(s,{default:()=>p});const p={percentShow:!0,scale:!0,roseType:!1,isRing:!1,labelShow:!1,opacity:100,b_width:100,b_height:100}}}]);

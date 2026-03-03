@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[9364],{99364:(l,a,e)=>{e.r(a),e.d(a,{default:()=>s});const s={columns:["value","label"],rows:[{label:"option1",value:"1"},{label:"option2",value:"2"},{label:"option3",value:"3"}]}}}]);

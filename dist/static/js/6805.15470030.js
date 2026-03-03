@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[6805],{16805:(e,a,r)=>{r.r(a),r.d(a,{default:()=>n});var t=r(72338);const s=["src"],c={__name:"iframe",props:{chartStyle:Object,data:String},setup(e){return(a,r)=>((0,t.openBlock)(),(0,t.createElementBlock)("iframe",{src:e.data,frameborder:"0",scrolling:"auto",height:"100%"},null,8,s))}},l=c,n=l}}]);

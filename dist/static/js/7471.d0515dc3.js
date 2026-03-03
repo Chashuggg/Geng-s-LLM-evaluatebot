@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[7471],{37471:(s,a,e)=>{e.r(a),e.d(a,{default:()=>c});const c={columns:["日志分析","漏洞分析"],rows:[{日志分析:1,漏洞分析:2}]}}}]);

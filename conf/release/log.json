@@ -1,0 +1,8 @@
+{
+  "fileName": "thbrain-service-grape.log",
+  "errorFileName": "thbrain-service-grape.error.log",
+  "format": "{time} {level} {message}",
+  "rotation": "100 MB",
+  "compression": "zip",
+  "level": "INFO"
+}

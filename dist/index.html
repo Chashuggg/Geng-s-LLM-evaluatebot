@@ -1,0 +1,23 @@
+<!doctype html><html lang=""><head><meta charset="utf-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>pangu-roof-admin</title><link rel="stylesheet" href="iconfont/iconfont.css"><link rel="stylesheet" href="style/index.css"/><script defer="defer" src="static/js/chunk-element-plus.5597b189.js" ></script><script defer="defer" src="static/js/chunk-axios.492f0b83.js" ></script><script defer="defer" src="static/js/chunk-vue-router.0b94d13b.js" ></script><script defer="defer" src="static/js/chunk-element-plus-icons-vue.3734d20b.js" ></script><script defer="defer" src="static/js/chunk-vuex.1b7f61b2.js" ></script><script defer="defer" src="static/js/chunk-libs.256e19ca.js" ></script><script defer="defer" src="static/js/app.90dd8b60.js" ></script></head><body><noscript><strong>We're sorry but pangu-roof-admin doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id="app"><div id="loader-wrapper"><div id="loader"></div><div class="load_title"></div></div></div><script>window.addEventListener('DOMContentLoaded', () => {
+        const productName = window.coreContext.application.universal.product.getProductName()
+        if (productName === 'cnsa' || productName === 'esa-console') {
+          window.coreContext.application.universal.product.injectScripts([
+            'mobileHeader/mobileHeader-dom.js',
+            // '/home/basic-dist/consoleHeader/index.js',
+            'mobileHeader/mobileHeader.js'
+          ])
+        }
+        if (productName === 'gpt') {
+          window.coreContext.application.universal.product.injectScripts([
+            'gpt/iframe-message.js',
+          ])
+        }
+        const useProductFavicon = window.coreContext.application.universal.product.getUseProductFavicon()
+        if (useProductFavicon) {
+          window.coreContext.application.universal.product.injectFavicon(`favicon/${productName}/favicon.ico`)
+        }
+      })</script><script entry="">if (window.__POWERED_BY_QIANKUN__) {
+           window.purehtml = window.qiankunLifecycle;  
+           console.log("在容器中运行")
+           console.log(window)
+      }</script></body></html>

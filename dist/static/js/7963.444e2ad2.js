@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[7963],{97963:(s,e,p)=>{s.exports=p.p+"static/img/index.47942e4d.png"}}]);

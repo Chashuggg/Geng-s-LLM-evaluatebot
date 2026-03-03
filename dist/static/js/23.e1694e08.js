@@ -1,0 +1,3 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[23],{40023:(e,t,l)=>{l.r(t),l.d(t,{default:()=>r});var a=l(72338),n=l(57790);l(5455);
+/*! @pangu/chart v1.3.11-2024-09-29 by Vis */
+const s=["innerHTML"],o={__name:"code",props:{data:{type:[Number,String]},rule:{type:Object},styled:{type:Object}},emits:["complete"],setup(e,{emit:t}){const l=t;return(0,a.onMounted)(()=>{l("complete")}),(t,l)=>{var n;return(0,a.openBlock)(),(0,a.createElementBlock)("div",{class:"custom",style:(0,a.normalizeStyle)(`font-family: ${e.styled.fontFamily};text-align:${(null==(n=e.rule)?void 0:n.align)||"left"};`),innerHTML:e.data},null,12,s)}}},r=(0,n._)(o,[["__scopeId","data-v-781ab247"]])}}]);

@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[5795],{5795:(s,a,e)=>{e.r(a),e.d(a,{default:()=>u});const u={columns:["url"],rows:[{url:"http://10.68.120.177/vis/frames?unique=p_JiBPAI45x"}]}}}]);

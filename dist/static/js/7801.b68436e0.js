@@ -1,0 +1,1 @@
+"use strict";(self["webpackJsonp_mavas"]=self["webpackJsonp_mavas"]||[]).push([[7801],{17801:(s,a,e)=>{e.r(a),e.d(a,{default:()=>p});const p={columns:["path"],rows:[{path:"dashboard/list/index"}]}}}]);
